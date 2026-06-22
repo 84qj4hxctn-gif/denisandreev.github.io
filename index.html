@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мое резюме</title>
+    <style>
+        /* ВСЯ КРАСОТА ТУТ */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f4f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .resume {
+            max-width: 800px;
+            width: 100%;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            padding: 40px;
+        }
+        h1 {
+            font-size: 36px;
+            color: #222;
+            border-bottom: 4px solid #6c63ff;
+            padding-bottom: 10px;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            font-size: 18px;
+            color: #6c63ff;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        .info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px 30px;
+            background: #f0f0f5;
+            padding: 15px 20px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+        }
+        .info span {
+            font-size: 14px;
+            color: #333;
+        }
+        .info strong {
+            color: #222;
+        }
+        h2 {
+            font-size: 22px;
+            color: #222;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+        .job {
+            font-weight: bold;
+            color: #222;
+        }
+        .company {
+            color: #6c63ff;
+        }
+        .date {
+            float: right;
+            color: #888;
+            font-size: 14px;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        ul li {
+            padding: 8px 0 8px 25px;
+            position: relative;
+            border-bottom: 1px solid #eee;
+        }
+        ul li::before {
+            content: "▸";
+            color: #6c63ff;
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 5px;
+        }
+        .skills span {
+            background: #6c63ff;
+            color: white;
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 14px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 14px;
+            color: #aaa;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+        /* Кнопка, которая что-то делает */
+        .btn {
+            display: inline-block;
+            background: #6c63ff;
+            color: white;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 30px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background: #5049c9;
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+<body>
+    <div class="resume">
+
+        <!-- ШАПКА -->
+        <h1>Андреев Денис</h1>
+        <div class="subtitle">Начинающий инженер-программист</div>
+
+        <!-- КОНТАКТЫ -->
+        <div class="info">
+            <span><strong>📧 Почта:</strong> denisandreev613@gmail.com</span>
+            <span><strong>📞 Телефон:</strong> +7 921 823-82-87</span>
+            <span><strong>📍 Город:</strong> Вологда</span>
+        </div>
+
+        <!-- О СЕБЕ -->
+        <h2>🚀 Обо мне</h2>
+        <p style="color: #555; line-height: 1.6;">
+            Начинающий техник по интеллектуальным интегрированным системам, умею работать с различными микроконтроллерами и так же их программировать. 
+            Хочу развиваться в этой сфере и создавать крутые устройства на микроконтроллерах.
+        </p>
+
+        <!-- ОПЫТ -->
+        <h2>💼 Опыт работы</h2>
+        <p><span class="job">Инженер-программист</span> — <span class="company">ООО "Энерджи"</span> <span class="date">2025 — 2026</span></p>
+        <ul>
+            <li>Участвовал в разработке и тестировании прошивок для микроконтроллеров семейства STM32 и AVR</li>
+            <li>Писал и отлаживал код на С/C++ для управления датчикками и исполнительными механизмами</li>
+	    <li>Работал с перефирийными интерфейсами</li>
+	    <li>Проводил стендовые испытания, снимал показания с осцилограффа и логического анализатора</li>
+        </ul>
+
+        <p style="margin-top: 10px;"><span class="job">Стажер-техник</span> — <span class="company">РЦС"Центр связи"</span> <span class="date">2024 — 2025</span></p>
+        <ul>
+            <li>Участвовал в настройке и обслуживании телекоммуникационного оборудования</li>
+            <li>Помогал в мониторинге каналов связи и диагностике сетевых устройств</li>
+	    <li>Осваивал работу с сетевыми протоколами, базовые настройки маршрутизаторов и коммутаторов</li>
+	    <li>Вел техническую документацию по результатам проверок</li>
+        </ul>
+
+        <!-- ОБРАЗОВАНИЕ -->
+        <h2>🎓 Образование</h2>
+        <p><span class="job">Вологодский колледж связи и информационных технологий</span> — Техник по интеллектуальным интегрированным системам</p>
+
+        <!-- НАВЫКИ (ТЕГИ) -->
+        <h2>🛠 Навыки</h2>
+        <div class="skills">
+            <span>C/C++</span>
+            <span>STM32</span>
+            <span>AVR</span>
+            <span>UART/SPI/I2C</span>
+            <span>HTML/CSS</span>
+	    <span>Оcциллограф</span>
+	    <span>Схемотехника</span>
+        </div>
+
+        <!-- ЖИВАЯ КНОПКА -->
+        <center>
+            <button class="btn" onclick="alert('Привет! Это мое резюме. Свяжитесь со мной!')">📩 Связаться со мной</button>
+        </center>
+
+        <div class="footer">
+            © 2026 Андреев Денис Евгеньевич · Сделано своими руками за 5 минут
+        </div>
+
+    </div>
+
+    <!-- Можно добавить еще магии JS сюда -->
+    <script>
+        // Если хочешь, чтобы при клике не выскакивало окно, а что-то менялось на странице — раскомментируй код ниже:
+        /*
+        document.querySelector('.btn').addEventListener('click', function() {
+            this.textContent = '✅ Спасибо!';
+            this.style.background = 'green';
+        });
+        */
+    </script>
+</body>
+</html>
